@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=693738108f">
 </head>
 <body>
 <header class="studio">
@@ -79,20 +79,9 @@
 
 <footer id="contact">
   <span>Heart and Mind Games</span>
-  <span class="mail"><a href="mailto:press@heartandmind.dev">press@heartandmind.dev</a> <button type="button" class="copy" data-copy="press@heartandmind.dev">Copy</button></span>
+  <span class="mail"><a href="mailto:press@heartandmind.dev">press@heartandmind.dev</a></span>
   <a href="https://bsky.app/profile/heartandmindgames.bsky.social">Bluesky</a>
   <a href="https://heartandmind.itch.io">itch.io</a>
 </footer>
-<script>
-/* A mailto link does nothing on a computer with no mail app set up, so the address can be copied too. */
-document.querySelectorAll("button.copy").forEach(function (b) {
-  b.addEventListener("click", function () {
-    navigator.clipboard.writeText(b.dataset.copy).then(function () {
-      b.textContent = "Copied";
-      setTimeout(function () { b.textContent = "Copy"; }, 1600);
-    });
-  });
-});
-</script>
 </body>
 </html>
